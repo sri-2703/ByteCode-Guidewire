@@ -1,5 +1,8 @@
 #  AI-Powered Income Protection for Delivery Workers
 
+## Team Members:
+Sushmasri (2300032754) , B.Likitha (2300032061) , MD Lathif (2300030433)
+
 ##  Problem
 Delivery workers depend on daily earnings, but disruptions such as heavy rain, extreme heat, pollution, or curfews can prevent them from working. This leads to direct income loss, with no structured financial protection.
 
@@ -131,6 +134,11 @@ Frontend prototype demonstrates:
 - Trust & risk score  
 - Fraud detection flow  
 - Automated claim simulation  
+
+---
+
+## Youtube Video : 
+https://youtu.be/CiMu9Ii37Xw?si=ZRMUI_tzmBFQt9_H
 
 ---
 
